@@ -1,20 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d075e2f5-0355-4024-a96b-72ea2959f3e4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/TelevisionOOPTask.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/manager/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/manager/television_manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/television.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_television_manager.py" afterDir="false" />
-    </list>
+    <list default="true" id="d075e2f5-0355-4024-a96b-72ea2959f3e4" name="Changes" comment="committed" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -168,7 +155,20 @@
       <option name="presentableId" value="Default" />
       <updated>1771193762505</updated>
     </task>
+    <task id="LOCAL-00001" summary="committed">
+      <option name="closed" value="true" />
+      <created>1771486888230</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1771486888230</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="committed" />
+    <option name="LAST_COMMIT_MESSAGE" value="committed" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
